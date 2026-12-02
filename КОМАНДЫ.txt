@@ -34,7 +34,7 @@ war — война и вступление в неё, peace — мир, surrende
 /states alliance accept <id>
 /states alliance break <id>
 /states war                               список войн, подготовка и стороны
-/states war declare <id>                    война, 1 час подготовки
+/states war declare <id> <причина>          нужны 25% защитников онлайн, 1 час подготовки
 /states war join <w1> <id>                  вступить за основное государство
 /states war peace <w1> <id>                 предложить отдельный мир
 /states war peace <w1> <id> accept          принять предложение

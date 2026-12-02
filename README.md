@@ -1,6 +1,8 @@
 # Клиент для друга
 
-Сборка с модом States mod 1.2.12 для Minecraft **1.21.1** с **NeoForge 21.1.266**.
+Скачайте [лаунчер LiWo для Windows](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/States-Launcher-1.4.14.exe). Он проверяет обновления при запуске. Для обновления сборки нажмите **Обновить**. [Описание выпуска 1.2.15](https://github.com/Leshy152/States-Server-minecraft-Public/releases/tag/client-v1.2.15).
+
+Сборка с модом States mod 1.2.15 для Minecraft **1.21.1** с **NeoForge 21.1.266**.
 
 1. Склонируй репозиторий или скачай его на GitHub через **Code → Download ZIP** и распакуй.
 2. Открой эту папку и запусти `Prepare-Client.bat`. Он соберёт MoreDiscs из трёх частей, сверит его SHA-256 и откроет папку `minecraft`.
