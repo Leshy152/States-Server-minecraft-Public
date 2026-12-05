@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "kind": "collab-launcher-channel",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "exe": {
-    "url": "https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/collab-launcher-channel/launcher-1.4.1.exe",
-    "size": 24542805,
-    "sha256": "d7a35ac1396807831226a0d6af3bc29693e959d2de73c4a458e3eb65190acc25"
+    "url": "https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/collab-launcher-channel/launcher-1.4.2.exe",
+    "size": 24544494,
+    "sha256": "15c047093e620be033943d5242ec9495a77f44c4494afe2b10bcf36d51005586"
   },
   "portable": {
-    "url": "https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/collab-launcher-channel/launcher-portable-1.4.1.zip",
-    "size": 16790746,
-    "sha256": "473625755e2e358a6b9646b4c5cb1d1c3a3cae5a3fc4031a017606077d99e14a"
+    "url": "https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/collab-launcher-channel/launcher-portable-1.4.2.zip",
+    "size": 16791183,
+    "sha256": "258bdab2e19202b7515560d5b337213f06462acffba4f39e99404bd863f53866"
   },
-  "signature": "mExRWiwD/UPg5a2EjwGvVCFFywtt6cGQHbc+PlyGF12T0WmvvoCuUKzymVDwneWbJpCSgkn3EgWPK27W3yXkAA=="
+  "signature": "1cT/rHGCfzRcukA8ho7djmADD5Ili7J8VjAkiamOhIDfO4r8Ks5recM+go/nMR9zHK1e4fRiyxWNd1Y3M8HEDg=="
 }
