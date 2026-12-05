@@ -2,17 +2,21 @@
 
 <!-- liwo-launcher -->
 
-### LiWo Portable
+### LiWo 1.4.15 для Windows x64
 
-**[Скачать LiWo Portable 1.4.14 с исходниками и Python](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/LiWo-Portable-1.4.14.zip)**
+**[Скачать LiWo 1.4.15 (.zip)](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/LiWo-Portable-1.4.15.zip)**
 
-Распакуйте весь ZIP и откройте `LiWo.cmd`. Сборку Minecraft обновляйте кнопкой **Обновить**. Когда появится уведомление о новой версии самого лаунчера, скачайте её ZIP вручную.
+Распакуйте архив целиком и откройте `LiWo.cmd`. Если раньше был LiWo 1.4.14, скачайте ZIP один раз. Установленная игра и сохранённые настройки используются из прежнего профиля Windows.
 
-SHA-256 архива Portable
+Начиная с этого выпуска LiWo проверяет подпись обновлений, скачивает их с GitHub и перезапускается, когда окно свободно. Кнопка **Обновить** устанавливает новые версии сборки Minecraft.
 
-`af40664c4ecf5396acc1a6e03b58f16830570b519ac63cbcfd4322907b59cda2`
+В этом выпуске обновили оформление, ускорили открытие настроек, добавили отмену скачивания и настройки уведомлений.
 
-[Подписанный манифест Portable](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/LiWo-Portable-1.4.14.json) · [Проверить хеш архива в VirusTotal](https://www.virustotal.com/gui/file/af40664c4ecf5396acc1a6e03b58f16830570b519ac63cbcfd4322907b59cda2)
+SHA-256 ZIP
+
+`89ae5b042ede4225f74c1be9ce5f267941d10f7dd6b83d4900994681c7978ab2`
+
+[Подписанный канал ZIP](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/states-portable.json) · [VirusTotal — 0/74](https://www.virustotal.com/gui/file/89ae5b042ede4225f74c1be9ce5f267941d10f7dd6b83d4900994681c7978ab2/detection)
 
 ### Установить сборку без лаунчера LiWo
 
