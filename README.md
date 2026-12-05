@@ -2,6 +2,18 @@
 
 <!-- liwo-launcher -->
 
+### LiWo Portable
+
+**[Скачать LiWo Portable 1.4.14 с исходниками и Python](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/LiWo-Portable-1.4.14.zip)**
+
+Распакуйте весь ZIP и откройте `LiWo.cmd`. Сборку Minecraft обновляйте кнопкой **Обновить**. Когда появится уведомление о новой версии самого лаунчера, скачайте её ZIP вручную.
+
+SHA-256 архива Portable
+
+`af40664c4ecf5396acc1a6e03b58f16830570b519ac63cbcfd4322907b59cda2`
+
+[Подписанный манифест Portable](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/LiWo-Portable-1.4.14.json) · [Проверить хеш архива в VirusTotal](https://www.virustotal.com/gui/file/af40664c4ecf5396acc1a6e03b58f16830570b519ac63cbcfd4322907b59cda2)
+
 ### Установить сборку без лаунчера LiWo
 
 [Скачать сборку Minecraft (.zip)](https://github.com/Leshy152/States-Server-minecraft-Public/releases/latest/download/states-client.zip) · [Адрес сервера и SHA-256 сборки](https://github.com/Leshy152/States-Server-minecraft-Public/releases/latest/download/states-update.json) · [Что изменилось](https://github.com/Leshy152/States-Server-minecraft-Public/releases/latest)
