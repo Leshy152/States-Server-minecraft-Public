@@ -1,6 +1,30 @@
-# Клиент для друга
+# LiWo · Light of the World
 
-Скачайте [лаунчер LiWo для Windows](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/States-Launcher-1.4.14.exe). Он проверяет обновления при запуске. Для обновления сборки нажмите **Обновить**. [Описание выпуска 1.3.1](https://github.com/Leshy152/States-Server-minecraft-Public/releases/tag/client-v1.3.1).
+<!-- liwo-launcher -->
+
+**[Скачать LiWo 1.4.14 для Windows x64 (.exe)](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/States-Launcher-1.4.14.exe)**
+
+**У этого EXE нет подписи Windows Authenticode.** Windows может показать предупреждение «Неизвестный издатель».
+
+В списке Assets также есть старые версии. Лаунчер проверяет обновления при запуске и сверяет подпись Ed25519 и SHA-256 перед установкой новой версии программы. Для обновления сборки Minecraft нажмите **Обновить**.
+
+SHA-256 файла `States-Launcher-1.4.14.exe`
+
+`4074a65be731524690488894c23ab4f29570e794eeb0579a80270c77e07108ec`
+
+[Подписанный манифест с SHA-256](https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/states-launcher-channel/states-launcher.json) · [Проверить хеш в VirusTotal](https://www.virustotal.com/gui/file/4074a65be731524690488894c23ab4f29570e794eeb0579a80270c77e07108ec)
+
+Чтобы сверить файл до запуска, откройте PowerShell в папке загрузки и выполните `Get-FileHash .\States-Launcher-1.4.14.exe -Algorithm SHA256`.
+
+### Установить сборку без лаунчера LiWo
+
+[Скачать сборку Minecraft (.zip)](https://github.com/Leshy152/States-Server-minecraft-Public/releases/latest/download/states-client.zip) · [Адрес сервера и SHA-256 сборки](https://github.com/Leshy152/States-Server-minecraft-Public/releases/latest/download/states-update.json) · [Что изменилось](https://github.com/Leshy152/States-Server-minecraft-Public/releases/latest)
+
+Распакуйте ZIP. В своём лаунчере создайте отдельный профиль Minecraft 1.21.1 с NeoForge 21.1.266 и Java 21. При закрытой игре скопируйте содержимое папки `minecraft` из архива в папку профиля. Запустите профиль и подключитесь по публичному адресу сервера. Войти можно в самой игре.
+
+<!-- /liwo-launcher -->
+
+### Установка из репозитория
 
 Сборка с модом polity state mod 1.3.1 для Minecraft **1.21.1** с **NeoForge 21.1.266**.
 
