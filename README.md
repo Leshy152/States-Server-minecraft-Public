@@ -42,7 +42,7 @@ SHA-256 файла `States-Launcher-1.4.14.exe`
 
 ### Установка из репозитория
 
-Сборка с модом polity state mod 1.3.2 для Minecraft **1.21.1** с **NeoForge 21.1.266**.
+Сборка с модом polity state mod 1.3.3 для Minecraft **1.21.1** с **NeoForge 21.1.266**.
 
 1. Склонируй репозиторий или скачай его на GitHub через **Code → Download ZIP** и распакуй.
 2. Открой эту папку и запусти `Prepare-Client.bat`. Он соберёт MoreDiscs из трёх частей, сверит его SHA-256 и откроет папку `minecraft`.
