@@ -1,13 +1,13 @@
 {
   "launcher": {
     "kind": "liwo-rust-exe",
-    "notes": "Секундомер в диагностике. История открытий LiWo и запусков Minecraft, время загрузки сборки, обновления, подготовки игры и общий итог.",
+    "notes": "Настройки → Игра и загрузка → Высокий приоритет Minecraft. По умолчанию включён. Фактический приоритет процесса отображается в диагностике запуска. «Быстрая загрузка моделей» ModernFix доступна отдельно и по умолчанию выключена. Перед включением появится предупреждение о возможных паузах и ошибках отображения.",
     "schema": 1,
-    "sha256": "f59a07935ca68ca04394901714639766510a4e2156f821e9b99f7d9fe67ce81f",
-    "size": 27342848,
-    "url": "https://glg-studio.com/liwo-updates/LiWo-Rust-1.4.59.exe",
-    "version": "1.4.59",
-    "signature": "BhtCAf01MnIzhpcaJj6Wu2UtU/z0DIIrMPLe4dN7Z9GaXiQFCjMPjz911jjuM2mYMcF8IKtcmORxxODZP/o2Bg=="
+    "sha256": "1117ab398219db9329c2eed87b742d521c8bbcb694ad3f5e1e74813244f18493",
+    "size": 27357184,
+    "url": "https://glg-studio.com/liwo-updates/LiWo-Rust-1.4.61.exe",
+    "version": "1.4.61",
+    "signature": "qWay87C1oHcjfq95da/xpJoDFVJgQjqkJUg/O67RXaiGgltOR+223QtGmTMjrJFBoaZv5PjQhkGO58fg6hJ1Aw=="
   },
   "pack": {
     "schema": 1,
