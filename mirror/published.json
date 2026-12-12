@@ -1,0 +1,26 @@
+{
+  "launcher": {
+    "kind": "liwo-rust-exe",
+    "notes": "Удаление сборки и лаунчера из настроек. Миры и скриншоты сохраняются по умолчанию. Загрузки с VDS, резервная докачка с GitHub и обновления по изменениям. История изменений со стрелками и описанием под лентой версий.",
+    "schema": 1,
+    "sha256": "33f3685af2b36b4711336c8c58da828a78e4c4f7c0526a2fcba90569782ae2d7",
+    "size": 27255808,
+    "url": "https://glg-studio.com/liwo-updates/LiWo-Rust-1.4.58.exe",
+    "version": "1.4.58",
+    "signature": "DRRX8oTZ82rAqhmicYvhIRA5Ct/qP7gFXM9n3Lrl/7vZy2dXOgjciPgyCPF9DZ95/TKcd7b+3ShQwXqSLb/KCA=="
+  },
+  "pack": {
+    "schema": 1,
+    "package": "states-client.zip",
+    "version": "1.3.5",
+    "minecraft": "1.21.1",
+    "neoforge": "21.1.266",
+    "sha256": "186f67f5bce31cb66c8bd826615e49af1eb286d427d4a1e550d2df7b1fda43e8",
+    "size": 675840798,
+    "url": "https://github.com/Leshy152/States-Server-minecraft-Public/releases/download/client-v1.3.5/states-client.zip",
+    "discord": "https://discord.gg/SRnPZ3AAre",
+    "server": "liwo.glg-studio.com:25565",
+    "notes": "Времена года, смена скина через F8, новые облики гвардейцев и бродяг. В Create добавлены Aeronautics, Blocks & Bogies, Threaded Trains, Interiors, Big Cannons и Radars. У радаров уменьшена область поиска, а снаряды и дым больше не подгружают чанки.",
+    "layout": "linked-legacy"
+  }
+}
