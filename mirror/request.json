@@ -1,17 +1,17 @@
 {
-  "tag": "liwo-v1.4.58",
+  "tag": "liwo-v1.4.59",
   "files": {
-    "LiWo-Rust-1.4.58.exe": {
-      "sha256": "33f3685af2b36b4711336c8c58da828a78e4c4f7c0526a2fcba90569782ae2d7",
-      "path": "LiWo-Rust-1.4.58.exe"
+    "LiWo-Rust-1.4.59.exe": {
+      "sha256": "f59a07935ca68ca04394901714639766510a4e2156f821e9b99f7d9fe67ce81f",
+      "path": "LiWo-Rust-1.4.59.exe"
     },
     "LiWoUpdater.exe": {
-      "sha256": "6e690a831f1e659e51f4b940633825b60ba3a91f7b6cfe556e010e454c890ecf",
-      "path": "mirror/1.4.58-LiWoUpdater.exe"
+      "sha256": "a4d27cdea7b4dd81fac5c0cc616ec96ea36e31d325a7a0fb9f119db3d8a57ba4",
+      "path": "mirror/1.4.59-LiWoUpdater.exe"
     },
     "states-rust.json": {
-      "sha256": "24dff0ae733aef0328b405987ef025f8860de3f4380ebb0cdd4ab472400ad38e",
-      "path": "mirror/1.4.58-states-rust.json"
+      "sha256": "0df52671f030603c062bfcaa31a1ecd6f664172f45d8c8cfdb3ae6fe030e67bf",
+      "path": "mirror/1.4.59-states-rust.json"
     }
   }
 }
