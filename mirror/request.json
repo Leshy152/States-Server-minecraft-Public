@@ -1,25 +1,17 @@
 {
-  "tag": "liwo-v1.4.54",
+  "tag": "liwo-v1.4.60",
   "files": {
-    "LiWo-Rust-1.4.50.exe": {
-      "path": "LiWo-Rust-1.4.50.exe",
-      "sha256": "15828c4c881bcfaeabe13932326bc0e7ab16f50c77a665e21eb81a02391d540b"
+    "LiWo-Rust-1.4.60.exe": {
+      "sha256": "4655405158079ebf67584bd7e88eec751ffa0a0856b392d6efe78d6a77e82917",
+      "path": "LiWo-Rust-1.4.60.exe"
     },
-    "LiWo-Rust-1.4.51.exe": {
-      "path": "LiWo-Rust-1.4.51.exe",
-      "sha256": "8d33272a241548bc3063c59cb3a12b1593f393b1df86836736c7f0e250be7377"
+    "LiWoUpdater.exe": {
+      "sha256": "6ff2fbb2955d1df94ba4c111ad7e6e9bd9b2030efb640ef57894d3dfe3793e6e",
+      "path": "mirror/1.4.60-LiWoUpdater.exe"
     },
-    "LiWo-Rust-1.4.52.exe": {
-      "path": "LiWo-Rust-1.4.52.exe",
-      "sha256": "070c1339fb4c7e94c46b350a40f53d976221d5b92c078e092be72e3f37edff5d"
-    },
-    "LiWo-Rust-1.4.53.exe": {
-      "path": "LiWo-Rust-1.4.53.exe",
-      "sha256": "fc5b39d61312d0da59edf75644fb480ccbfa77185f4bdb24a42ffd484432a0f2"
-    },
-    "LiWo-Rust-1.4.54.exe": {
-      "path": "LiWo-Rust-1.4.54.exe",
-      "sha256": "ebbfdbb503b7f9fc0e4c52b9c3efb7f3632596cec2af1818568565ce2437acf0"
+    "states-rust.json": {
+      "sha256": "312a4e35d33e547936a3ecdae7e34840b3a035e56f5704a675f70de4accebe70",
+      "path": "mirror/1.4.60-states-rust.json"
     }
   }
 }
