@@ -1,13 +1,13 @@
 {
   "launcher": {
     "kind": "liwo-rust-exe",
-    "notes": "Удаление сборки и лаунчера из настроек. Миры и скриншоты сохраняются по умолчанию. Загрузки с VDS, резервная докачка с GitHub и обновления по изменениям. История изменений со стрелками и описанием под лентой версий.",
+    "notes": "Секундомер в диагностике. История открытий LiWo и запусков Minecraft, время загрузки сборки, обновления, подготовки игры и общий итог.",
     "schema": 1,
-    "sha256": "33f3685af2b36b4711336c8c58da828a78e4c4f7c0526a2fcba90569782ae2d7",
-    "size": 27255808,
-    "url": "https://glg-studio.com/liwo-updates/LiWo-Rust-1.4.58.exe",
-    "version": "1.4.58",
-    "signature": "DRRX8oTZ82rAqhmicYvhIRA5Ct/qP7gFXM9n3Lrl/7vZy2dXOgjciPgyCPF9DZ95/TKcd7b+3ShQwXqSLb/KCA=="
+    "sha256": "f59a07935ca68ca04394901714639766510a4e2156f821e9b99f7d9fe67ce81f",
+    "size": 27342848,
+    "url": "https://glg-studio.com/liwo-updates/LiWo-Rust-1.4.59.exe",
+    "version": "1.4.59",
+    "signature": "BhtCAf01MnIzhpcaJj6Wu2UtU/z0DIIrMPLe4dN7Z9GaXiQFCjMPjz911jjuM2mYMcF8IKtcmORxxODZP/o2Bg=="
   },
   "pack": {
     "schema": 1,
