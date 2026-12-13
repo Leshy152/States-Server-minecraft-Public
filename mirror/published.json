@@ -1,13 +1,13 @@
 {
   "launcher": {
     "kind": "liwo-rust-exe",
-    "notes": "Настройки → Игра и загрузка → Высокий приоритет Minecraft. По умолчанию включён. Фактический приоритет процесса отображается в диагностике запуска. «Быстрая загрузка моделей» ModernFix доступна отдельно и по умолчанию выключена. Перед включением появится предупреждение о возможных паузах и ошибках отображения.",
+    "notes": "Настройки → Экспериментальные. Добавлен LiWo Performance 0.3.0 для плавной загрузки мира и механизмов Create. Здесь же доступны быстрая загрузка моделей и рекомендации по графике с откатом. Оба эксперимента выключены по умолчанию. В диагностике можно скопировать сеанс, открыть таблицу CSV и добровольно включить отправку сводок. Для каждой ошибки LiWo спрашивает разрешение отдельно.",
     "schema": 1,
-    "sha256": "1117ab398219db9329c2eed87b742d521c8bbcb694ad3f5e1e74813244f18493",
-    "size": 27357184,
-    "url": "https://glg-studio.com/liwo-updates/LiWo-Rust-1.4.61.exe",
-    "version": "1.4.61",
-    "signature": "qWay87C1oHcjfq95da/xpJoDFVJgQjqkJUg/O67RXaiGgltOR+223QtGmTMjrJFBoaZv5PjQhkGO58fg6hJ1Aw=="
+    "sha256": "a9f5fa38208b59debb48fca646eee54b62de93756a55fb2a87c029a038da1dab",
+    "size": 29030912,
+    "url": "https://glg-studio.com/liwo-updates/LiWo-Rust-1.4.62.exe",
+    "version": "1.4.62",
+    "signature": "Xe6VfEERGUpkvz2PBUu4SpJMTb7O2zaOkOPiaDj/l50wNOmo49uUetEA8xDcmBXTfSYs/AxaBMFFOY5DqjNhDQ=="
   },
   "pack": {
     "delta": {
