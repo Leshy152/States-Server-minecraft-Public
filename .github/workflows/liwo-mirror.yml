@@ -26,7 +26,7 @@ jobs:
           if not re.fullmatch(r'(?:liwo|client)-v[0-9]+\.[0-9]+\.[0-9]+',tag):raise ValueError('tag')
           files=[]
           for dest,item in data['files'].items():
-              if not re.fullmatch(r'(?:LiWo-Rust-[0-9.]+\.exe|LiWoUpdater\.exe|states-rust\.json|states-client\.zip|states-update\.json|[0-9a-f]{64}\.delta)',dest):raise ValueError('name')
+              if not re.fullmatch(r'(?:LiWo-Rust-[0-9.]+\.exe|LiWoUpdater\.exe|LiWo-Linux-[0-9.]+-x64\.zip|LiWo-Mac-[0-9.]+-arm64\.zip|states-rust\.json|states-client\.zip|states-update\.json|[0-9a-f]{64}\.delta)',dest):raise ValueError('name')
               path=item['path']
               if not re.fullmatch(r'(?:packs/|mirror/)?[a-zA-Z0-9._-]+',path) or '..' in path:raise ValueError('path')
               subprocess.run(['curl','-fsS','--retry','3','--max-time','600','--max-filesize','2147483648','-o',dest,'https://glg-studio.com/liwo-updates/'+path],check=True)
